@@ -1,0 +1,11 @@
+📘 Lesson 2: Files & Directories
+
+Learn how to:
+- Create a directory (mkdir)
+- Create a file (touch)
+- Delete a file (rm)
+
+Commands to practice:
+- mkdir testdir
+- touch testfile.txt
+- rm testfile.txt

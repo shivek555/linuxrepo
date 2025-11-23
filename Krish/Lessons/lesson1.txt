@@ -1,0 +1,11 @@
+📘 Lesson 1: Basic Navigation
+
+Learn how to:
+- Print the current working directory (pwd)
+- List files and folders (ls)
+- Move between directories (cd)
+
+Commands to practice:
+- pwd
+- ls
+- cd ..
